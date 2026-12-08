@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Confituur — Huisbereide confituur</title>
+    <meta
+      name="description"
+      content="Huisbereide confituur in vier smaken: aardbei, peer, kiwi en pompoen. Met de hand gekookt in kleine batches."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Nunito+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body data-pagina="home">
+    <header class="balk">
+      <div class="balk-binnen">
+        <a class="merk" href="index.html">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M7.5 2h9a1 1 0 0 1 0 2h-9a1 1 0 0 1 0-2Z" />
+            <path d="M6.5 6h11a1 1 0 0 1 1 1v1.2c0 .5-.2.9-.5 1.3l-.5.6v8.4A3.5 3.5 0 0 1 14 22h-4a3.5 3.5 0 0 1-3.5-3.5v-8.4l-.5-.6c-.3-.4-.5-.8-.5-1.3V7a1 1 0 0 1 1-1Zm1.9 6.5c1.5-.8 2.7-.8 3.9 0 1.4.9 2.9.9 4.2 0v6A1.5 1.5 0 0 1 15 20H9a1.5 1.5 0 0 1-1.5-1.5v-6Z" />
+          </svg>
+          Atelier Confituur
+        </a>
+        <nav class="navigatie" aria-label="Hoofdnavigatie">
+          <a href="index.html" class="actief" aria-current="page">Home</a>
+          <a href="bestellen.html">Bestellen</a>
+          <a href="bestellen.html" class="mand-link">Winkelmand <span id="mand-teller" class="teller">0</span></a>
+          <a href="overzicht.html">Overzicht <span id="nav-teller" class="teller">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero binnen">
+        <p class="eyebrow">Huisbereid in kleine batches</p>
+        <h1>Confituur zoals bij oma,<br /><em>eerlijk fruitig en met de hand gekookt</em></h1>
+        <p class="hero-tekst">
+          In ons atelier koken we elk seizoen opnieuw rijp fruit uit de streek tot
+          ambachtelijke confituur. Zonder conserveermiddelen, met gewoon te veel suiker
+          en heel veel geduld. Kies jouw favoriete pot en haal ze vers bij ons af.
+        </p>
+        <div class="hero-acties">
+          <a class="knop knop-hoofd" href="#smaken">Bekijk onze smaken</a>
+          <a class="knop knop-lijn" href="bestellen.html">Direct bestellen</a>
+        </div>
+        <ul class="kenmerken">
+          <li>Seizoensfruit van de streek</li>
+          <li>Gekookt in kleine batches</li>
+          <li>Zonder conserveermiddelen</li>
+        </ul>
+      </section>
+
+      <section id="smaken" class="producten binnen">
+        <div class="producten-kop">
+          <h2>Onze vier smaken</h2>
+          <p class="sectie-tekst">
+            Elke pot is met de hand gevuld en genummerd. Voeg meerdere smaken toe aan je winkelmandje
+            en kies daarna één gezamenlijk ophaalmoment.
+          </p>
+        </div>
+
+        <!-- Eigen foto's uit public/uploads, aangeleverd voor deze webshop. -->
+        <div class="producten-grid">
+          <article class="product-kaart">
+            <img
+              src="uploads/aardbei.webp"
+              alt="Pot huisbereide aardbeiconfituur met verse aardbeien"
+              loading="lazy"
+            />
+            <div class="product-inhoud">
+              <h3>Aardbei</h3>
+              <p>Zongerijpte aardbeien van de streek, licht gekonfijt met echte vanille.</p>
+              <div class="product-onder">
+                <span class="prijs">&euro;&nbsp;6,50</span>
+                <div class="product-actie">
+                  <label class="sr-only" for="aantal-aardbei">Aantal aardbeipotjes</label>
+                  <input class="kaart-aantal" id="aantal-aardbei" type="number" min="1" max="99" value="1" data-product="aardbei" />
+                  <button class="knop knop-hoofd knop-klein mand-knop" type="button" data-product="aardbei">In winkelmand</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-kaart">
+            <img
+              src="uploads/peer.jpg"
+              alt="Pot perenconfituur naast verse peren"
+              loading="lazy"
+            />
+            <div class="product-inhoud">
+              <h3>Peer</h3>
+              <p>Sappige Conference-peren met een vleugje kaneel en een toef citroen.</p>
+              <div class="product-onder">
+                <span class="prijs">&euro;&nbsp;6,00</span>
+                <div class="product-actie">
+                  <label class="sr-only" for="aantal-peer">Aantal perenpotjes</label>
+                  <input class="kaart-aantal" id="aantal-peer" type="number" min="1" max="99" value="1" data-product="peer" />
+                  <button class="knop knop-hoofd knop-klein mand-knop" type="button" data-product="peer">In winkelmand</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-kaart">
+            <img
+              src="uploads/kiwi.jpg"
+              alt="Rijpe groene kiwi's op een houten dienblad"
+              loading="lazy"
+            />
+            <div class="product-inhoud">
+              <h3>Kiwi</h3>
+              <p>Friszure groene kiwi met limoen en een fijn accent van verse munt.</p>
+              <div class="product-onder">
+                <span class="prijs">&euro;&nbsp;6,50</span>
+                <div class="product-actie">
+                  <label class="sr-only" for="aantal-kiwi">Aantal kiwipotjes</label>
+                  <input class="kaart-aantal" id="aantal-kiwi" type="number" min="1" max="99" value="1" data-product="kiwi" />
+                  <button class="knop knop-hoofd knop-klein mand-knop" type="button" data-product="kiwi">In winkelmand</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-kaart">
+            <img
+              src="uploads/pompoen.jpg"
+              alt="Pot confituur in een warm, herfstig keukentafereel"
+              loading="lazy"
+            />
+            <div class="product-inhoud">
+              <h3>Pompoen</h3>
+              <p>Romige pompoen met speculaaskruiden en een zweem ahornsiroop.</p>
+              <div class="product-onder">
+                <span class="prijs">&euro;&nbsp;5,50</span>
+                <div class="product-actie">
+                  <label class="sr-only" for="aantal-pompoen">Aantal pompoenpotjes</label>
+                  <input class="kaart-aantal" id="aantal-pompoen" type="number" min="1" max="99" value="1" data-product="pompoen" />
+                  <button class="knop knop-hoofd knop-klein mand-knop" type="button" data-product="pompoen">In winkelmand</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="binnen">
+        <p><strong>Atelier Confituur</strong> — huisbereide confituur, met de hand gekookt.</p>
+        <p>Demo-webshop: je bestellingen worden lokaal in je eigen browser bewaard.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
